@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://opentechnepal.github.io/PflegeLock-App-Privacy/">
+  <title>Datenschutzerklärung – PflegeLock</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --text: #1a1a1a;
+      --muted: #555;
+      --bg: #fafafa;
+      --card: #fff;
+      --border: #e0e0e0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #f0f0f0;
+        --muted: #aaa;
+        --bg: #121212;
+        --card: #1e1e1e;
+        --border: #333;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+    h1 {
+      font-size: 1.75rem;
+      margin: 0 0 0.25rem;
+    }
+    .meta {
+      color: var(--muted);
+      margin: 0 0 2rem;
+      font-size: 0.95rem;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1rem;
+    }
+    h2 {
+      font-size: 1.1rem;
+      margin: 0 0 0.75rem;
+    }
+    p, ul { margin: 0 0 0.75rem; }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.35rem; }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    a { color: #1565c0; }
+    @media (prefers-color-scheme: dark) {
+      a { color: #64b5f6; }
+    }
+    footer {
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Datenschutzerklärung für PflegeLock</h1>
+    <p class="meta">Stand: Juni 2026</p>
+
+    <section>
+      <h2>1. Verantwortlicher</h2>
+      <p>
+        Diese App wird als Lern- und Weck-App für Pflegeausbildung bereitgestellt.
+        Bei Fragen zum Datenschutz wenden Sie sich an:
+        <a href="mailto:support@kushal28.com.np">support@kushal28.com.np</a>
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Grundsatz: Offline und lokal</h2>
+      <p>
+        PflegeLock funktioniert vollständig offline. Es gibt keine Benutzerkonten,
+        keine Cloud-Synchronisation und keine Verbindung zu externen Servern während der Nutzung.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Welche Daten werden gespeichert?</h2>
+      <p>Alle Daten verbleiben ausschließlich auf Ihrem Gerät:</p>
+      <ul>
+        <li>Lernfortschritt, Statistiken und Abzeichen (SQLite-Datenbank „pflegelock.db“)</li>
+        <li>Profilangaben wie Name und Ausbildungsjahr (SharedPreferences)</li>
+        <li>Alarmzeiten, Snooze-Einstellungen und App-Einstellungen (SharedPreferences)</li>
+        <li>Fragenkatalog (in der App mitgeliefert, lokal in SQLite)</li>
+      </ul>
+      <p>Diese Daten werden nicht an uns oder Dritte übertragen.</p>
+    </section>
+
+    <section>
+      <h2>4. Was wir nicht tun</h2>
+      <ul>
+        <li>Keine Analyse- oder Tracking-Dienste (kein Google Analytics, Firebase Analytics o. Ä.)</li>
+        <li>Keine Werbung</li>
+        <li>Keine Weitergabe personenbezogener Daten an Dritte</li>
+        <li>Kein Upload von Lern- oder Profildaten in die Cloud</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Berechtigungen</h2>
+      <p>
+        Die App benötigt Android-Berechtigungen für Wecker, Benachrichtigungen, Vibration
+        und den Betrieb nach dem Gerätestart. Diese dienen ausschließlich der Alarm- und
+        Lernfunktion auf Ihrem Gerät.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Daten löschen</h2>
+      <p>
+        Sie können alle lokalen Daten jederzeit unter Einstellungen → „Daten zurücksetzen“ löschen.
+        Die Deinstallation der App entfernt ebenfalls alle gespeicherten Daten von Ihrem Gerät.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Änderungen</h2>
+      <p>
+        Diese Datenschutzerklärung kann bei App-Updates angepasst werden.
+        Die aktuelle Fassung finden Sie in der App unter Einstellungen → Datenschutz.
+      </p>
+    </section>
+
+    <footer>
+      <p>PflegeLock – Lern- und Weck-App für Pflegeausbildung</p>
+    </footer>
+  </main>
+</body>
+</html>
